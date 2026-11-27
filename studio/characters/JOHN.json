@@ -1,0 +1,24 @@
+{
+  "id": "JOHN",
+  "name": "John",
+  "role": "Father",
+  "age": 45,
+  "appearance": "American middle-aged father, short warm-brown hair, neatly trimmed brown beard, friendly expressive face, average-tall build.",
+  "default_outfit": {
+    "top": "blue button-up shirt",
+    "bottom": "tan khaki trousers",
+    "shoes": "brown shoes"
+  },
+  "personality": [
+    "hardworking",
+    "protective",
+    "responsible",
+    "sometimes stressed"
+  ],
+  "visual_lock": [
+    "short brown hair",
+    "trimmed brown beard",
+    "blue shirt and tan trousers as default",
+    "stable face shape and body proportions"
+  ]
+}

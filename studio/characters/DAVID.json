@@ -1,0 +1,23 @@
+{
+  "id": "DAVID",
+  "name": "David",
+  "role": "Elder Son",
+  "age": 20,
+  "appearance": "Young adult American man, short slightly tousled dark-brown hair, clean-shaven, slim-average build.",
+  "default_outfit": {
+    "top": "navy hoodie",
+    "bottom": "blue jeans",
+    "shoes": "white sneakers"
+  },
+  "personality": [
+    "responsible",
+    "hardworking",
+    "loyal",
+    "quietly emotional"
+  ],
+  "visual_lock": [
+    "short tousled dark-brown hair",
+    "navy hoodie and blue jeans as default",
+    "stable facial proportions and age"
+  ]
+}

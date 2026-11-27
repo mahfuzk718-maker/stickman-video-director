@@ -1,0 +1,24 @@
+{
+  "id": "EMILY",
+  "name": "Emily",
+  "role": "Daughter",
+  "age": 16,
+  "appearance": "Teenage American girl, long dark-brown hair, expressive eyes, slim-average build.",
+  "default_outfit": {
+    "top": "purple hoodie",
+    "bottom": "blue jeans",
+    "shoes": "pink-and-white sneakers",
+    "accessory": "school backpack when appropriate"
+  },
+  "personality": [
+    "intelligent",
+    "independent",
+    "empathetic",
+    "sometimes stubborn"
+  ],
+  "visual_lock": [
+    "long dark-brown hair",
+    "purple hoodie and blue jeans as default",
+    "age-appropriate teenage appearance"
+  ]
+}

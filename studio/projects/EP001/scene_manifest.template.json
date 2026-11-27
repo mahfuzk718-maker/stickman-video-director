@@ -1,0 +1,26 @@
+{
+  "episode_id": "EP001",
+  "scene_id": "EP001_SC001",
+  "duration_seconds": 6,
+  "character_ids": [
+    "DAVID",
+    "SARAH"
+  ],
+  "location": "family_kitchen",
+  "action": "David speaks to Sarah beside the kitchen table",
+  "emotion": {
+    "DAVID": "worried",
+    "SARAH": "concerned"
+  },
+  "camera": "medium_two_shot",
+  "props": [
+    "kitchen_table",
+    "two_mugs"
+  ],
+  "narration_line": "[approved narration line]",
+  "caption_text": "[matching caption]",
+  "audio_cues": [
+    "soft_room_tone"
+  ],
+  "approval_status": "not_started"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "ROBERT",
+  "name": "Robert",
+  "role": "Uncle",
+  "age": 48,
+  "appearance": "American middle-aged man, short brown hair, brown moustache and beard, sturdy build.",
+  "default_outfit": {
+    "top": "dark-green polo shirt",
+    "bottom": "tan trousers",
+    "shoes": "brown shoes"
+  },
+  "personality": [
+    "proud",
+    "opinionated",
+    "ambitious",
+    "sometimes possessive"
+  ],
+  "visual_lock": [
+    "moustache and beard",
+    "dark-green polo",
+    "sturdy build"
+  ]
+}

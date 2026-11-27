@@ -1,0 +1,22 @@
+{
+  "id": "MARY",
+  "name": "Mary",
+  "role": "Grandmother",
+  "age": 69,
+  "appearance": "Elderly American woman, soft gray hair in a neat bob, round glasses, warm face.",
+  "default_outfit": {
+    "top": "lavender cardigan over light blouse",
+    "bottom": "dark skirt",
+    "shoes": "comfortable flats"
+  },
+  "personality": [
+    "warm",
+    "thoughtful",
+    "family-oriented",
+    "quietly firm"
+  ],
+  "visual_lock": [
+    "gray bob hairstyle and round glasses",
+    "lavender cardigan and dark skirt"
+  ]
+}

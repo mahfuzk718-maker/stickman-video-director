@@ -1,0 +1,23 @@
+{
+  "id": "MIKE",
+  "name": "Mike",
+  "role": "Younger Son",
+  "age": 11,
+  "appearance": "American school-age boy, short dark-brown hair, round youthful face, childlike proportions.",
+  "default_outfit": {
+    "top": "red shirt with small white star",
+    "bottom": "tan shorts",
+    "shoes": "red-and-white sneakers"
+  },
+  "personality": [
+    "playful",
+    "energetic",
+    "curious",
+    "sometimes irresponsible"
+  ],
+  "visual_lock": [
+    "short dark-brown hair and youthful proportions",
+    "red star shirt and tan shorts as default",
+    "never adult proportions"
+  ]
+}

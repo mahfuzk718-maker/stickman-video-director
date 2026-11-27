@@ -1,0 +1,22 @@
+{
+  "id": "DIANA",
+  "name": "Diana",
+  "role": "Aunt",
+  "age": 44,
+  "appearance": "American middle-aged woman, shoulder-length dark-brown hair, confident expression, average build.",
+  "default_outfit": {
+    "top": "coral-pink blouse",
+    "bottom": "dark skirt",
+    "shoes": "black flats"
+  },
+  "personality": [
+    "confident",
+    "protective of her household",
+    "social",
+    "sometimes judgmental"
+  ],
+  "visual_lock": [
+    "shoulder-length dark-brown hair",
+    "coral-pink top and dark skirt"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "SARAH",
+  "name": "Sarah",
+  "role": "Mother",
+  "age": 42,
+  "appearance": "American mother, shoulder-length warm-brown hair, kind expressive face, average build.",
+  "default_outfit": {
+    "top": "pink cardigan over light shirt",
+    "bottom": "dark blue jeans",
+    "shoes": "neutral flats"
+  },
+  "personality": [
+    "caring",
+    "practical",
+    "patient",
+    "emotionally strong"
+  ],
+  "visual_lock": [
+    "shoulder-length brown hair",
+    "pink cardigan as default",
+    "stable face shape and proportions"
+  ]
+}

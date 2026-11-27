@@ -1,0 +1,22 @@
+{
+  "id": "WILLIAM",
+  "name": "William",
+  "role": "Grandfather",
+  "age": 72,
+  "appearance": "Elderly American man, short white hair, round glasses, white moustache, gentle face, slightly stooped posture.",
+  "default_outfit": {
+    "top": "brown sweater vest over light-blue shirt",
+    "bottom": "charcoal trousers",
+    "accessory": "walking cane"
+  },
+  "personality": [
+    "wise",
+    "traditional",
+    "gentle",
+    "observant"
+  ],
+  "visual_lock": [
+    "white hair, round glasses and moustache",
+    "brown sweater vest and cane"
+  ]
+}
